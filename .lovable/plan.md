@@ -3,7 +3,7 @@
 ## Scope and approval boundary
 Planning only. Keep the existing Persian frontend, routes, layout, brand, navigation and working features. No migrations, provider requests, market price imports, schedules, account pages or admin screens are authorised yet.
 
-The attached **BegoChand_Phase2_Backend_Plan_v3.md** is the detailed schema and implementation report. The two attached v2 Mermaid diagrams show architecture and relationships. Review these together; earlier report versions and unversioned diagrams were working drafts and are superseded.
+The revised draft is `docs/backend-schema-v4.md`, including its additional integrity rules and migration-order refinement. It supersedes conflicting details below. The older external v3 report and diagrams are not bundled in this repository. No database changes are authorized; explicit owner approval is still required.
 
 ## Architecture to approve
 - Existing browser → TanStack server read functions → bounded, licensed PostgreSQL read RPCs → Supabase data. No browser calls to provider APIs.
